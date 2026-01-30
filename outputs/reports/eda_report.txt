@@ -1,0 +1,27 @@
+Career Path Dataset - EDA Report
+=============================================
+
+Total Rows: 4999
+Total Columns: 8
+Average CGPA: 77.48
+Min CGPA: 60
+Max CGPA: 95
+
+Top Recommended Careers:
+- clerk: 432
+- marketing executive: 432
+- ml engineer: 428
+- research scientist: 419
+- software engineer: 417
+- school counselor: 417
+- financial analyst: 413
+- sales assistant: 413
+- junior accountant: 413
+- data entry operator: 413
+
+Education Level Distribution:
+- master's: 1027
+- bachelor's: 1021
+- matric: 1014
+- intermediate: 973
+- phd: 964
